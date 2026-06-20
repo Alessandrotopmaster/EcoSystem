@@ -1,0 +1,182 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradiente dourado para anéis e metais -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="25%" stop-color="#e8c65a"/>
+      <stop offset="50%" stop-color="#b8862f"/>
+      <stop offset="75%" stop-color="#e8c65a"/>
+      <stop offset="100%" stop-color="#7a5418"/>
+    </linearGradient>
+
+    <linearGradient id="bronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d99a5b"/>
+      <stop offset="50%" stop-color="#8a4f23"/>
+      <stop offset="100%" stop-color="#5c3315"/>
+    </linearGradient>
+
+    <radialGradient id="sphereGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff8df"/>
+      <stop offset="35%" stop-color="#f0c94a"/>
+      <stop offset="75%" stop-color="#a87a1f"/>
+      <stop offset="100%" stop-color="#6b4c12"/>
+    </radialGradient>
+
+    <radialGradient id="sphereGreen" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e9ffd6"/>
+      <stop offset="35%" stop-color="#7fc24a"/>
+      <stop offset="75%" stop-color="#2f6b1f"/>
+      <stop offset="100%" stop-color="#173d10"/>
+    </radialGradient>
+
+    <linearGradient id="leafGreenDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5fae3c"/>
+      <stop offset="50%" stop-color="#2f7a22"/>
+      <stop offset="100%" stop-color="#16450f"/>
+    </linearGradient>
+
+    <linearGradient id="leafGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6dd8a"/>
+      <stop offset="50%" stop-color="#c89a3f"/>
+      <stop offset="100%" stop-color="#8a6620"/>
+    </linearGradient>
+
+    <linearGradient id="panelBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d6fa8"/>
+      <stop offset="50%" stop-color="#1c3a5e"/>
+      <stop offset="100%" stop-color="#0d1e33"/>
+    </linearGradient>
+
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1c3a14"/>
+      <stop offset="100%" stop-color="#0a1607"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundo circular -->
+  <circle cx="200" cy="200" r="195" fill="url(#bgGlow)"/>
+
+  <!-- Anel externo dourado -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <circle cx="200" cy="200" r="176" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+
+  <!-- Trilha de "células solares" contornando todo o anel, na faixa entre 176 e 188 -->
+  <g opacity="0.9">
+    <circle cx="200" cy="200" r="182" fill="none" stroke="#16314f" stroke-width="10"/>
+    <circle cx="200" cy="200" r="182" fill="none" stroke="#9fc4e8" stroke-width="1" stroke-dasharray="6.3 2.4" opacity="0.8"/>
+  </g>
+
+  <!-- Fundo do anel intermediário (preenche a faixa entre anel externo e anel interno) -->
+  <circle cx="200" cy="200" r="170" fill="#0c1a09"/>
+
+  <!-- ===== Elementos decorativos na faixa intermediária (entre r=120 e r=170) ===== -->
+
+  <!-- Fios trançados -->
+  <g fill="none" stroke="url(#gold)" stroke-width="3.5" opacity="0.5">
+    <path d="M 88 122 C 62 162, 62 238, 92 280"/>
+    <path d="M 106 114 C 80 158, 82 250, 116 286"/>
+  </g>
+  <g fill="none" stroke="#cfd2d6" stroke-width="2.5" opacity="0.4">
+    <path d="M 308 118 C 336 160, 334 240, 302 282"/>
+  </g>
+
+  <!-- Engrenagem (esquerda) -->
+  <g transform="translate(76,168)" fill="url(#bronze)" opacity="0.95">
+    <circle r="24"/>
+    <rect x="-4.2" y="-32" width="8.4" height="11" rx="2"/>
+    <rect x="-4.2" y="21" width="8.4" height="11" rx="2"/>
+    <rect x="-32" y="-4.2" width="11" height="8.4" rx="2"/>
+    <rect x="21" y="-4.2" width="11" height="8.4" rx="2"/>
+    <g transform="rotate(45)">
+      <rect x="-4.2" y="-32" width="8.4" height="11" rx="2"/>
+      <rect x="-4.2" y="21" width="8.4" height="11" rx="2"/>
+      <rect x="-32" y="-4.2" width="11" height="8.4" rx="2"/>
+      <rect x="21" y="-4.2" width="11" height="8.4" rx="2"/>
+    </g>
+    <circle r="9" fill="#1c130a"/>
+    <circle r="9" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+  </g>
+  <g stroke="#cfd2d6" stroke-width="2.2" fill="none" opacity="0.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 76 192 L 76 208 L 92 208"/>
+    <circle cx="92" cy="208" r="2.8" fill="#cfd2d6" stroke="none"/>
+  </g>
+
+  <!-- Painel solar (direita) -->
+  <g transform="translate(280,120) rotate(18)">
+    <rect x="0" y="0" width="52" height="38" rx="3" fill="url(#panelBlue)" stroke="url(#gold)" stroke-width="2.2"/>
+    <g stroke="#9fc4e8" stroke-width="1.1" opacity="0.7">
+      <line x1="13" y1="0" x2="13" y2="38"/>
+      <line x1="26" y1="0" x2="26" y2="38"/>
+      <line x1="39" y1="0" x2="39" y2="38"/>
+      <line x1="0" y1="12.6" x2="52" y2="12.6"/>
+      <line x1="0" y1="25.3" x2="52" y2="25.3"/>
+    </g>
+  </g>
+  <g transform="translate(290,166) rotate(18)">
+    <rect x="0" y="0" width="36" height="25" rx="3" fill="url(#panelBlue)" stroke="url(#gold)" stroke-width="1.8" opacity="0.92"/>
+    <g stroke="#9fc4e8" stroke-width="0.9" opacity="0.6">
+      <line x1="9" y1="0" x2="9" y2="25"/>
+      <line x1="18" y1="0" x2="18" y2="25"/>
+      <line x1="27" y1="0" x2="27" y2="25"/>
+      <line x1="0" y1="8.3" x2="36" y2="8.3"/>
+      <line x1="0" y1="16.6" x2="36" y2="16.6"/>
+    </g>
+  </g>
+
+  <!-- Parafusos do anel externo (por cima de tudo na borda) -->
+  <g fill="url(#gold)" stroke="#5c4413" stroke-width="0.5">
+    <circle cx="200" cy="9" r="5.5"/>
+    <circle cx="391" cy="200" r="5.5"/>
+    <circle cx="200" cy="391" r="5.5"/>
+    <circle cx="9" cy="200" r="5.5"/>
+    <circle cx="335" cy="65" r="4.5"/>
+    <circle cx="335" cy="335" r="4.5"/>
+    <circle cx="65" cy="335" r="4.5"/>
+    <circle cx="65" cy="65" r="4.5"/>
+  </g>
+
+  <!-- ===== Anel interno + núcleo de esferas ===== -->
+  <circle cx="200" cy="200" r="104" fill="#0c1a09" stroke="url(#gold)" stroke-width="3.5"/>
+  <circle cx="200" cy="200" r="97" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.45"/>
+
+  <!-- Esferas metálicas (núcleo de energia) -->
+  <g>
+    <line x1="200" y1="155" x2="163" y2="133" stroke="url(#gold)" stroke-width="2.5" opacity="0.75"/>
+    <line x1="200" y1="155" x2="237" y2="133" stroke="url(#gold)" stroke-width="2.5" opacity="0.75"/>
+    <line x1="200" y1="155" x2="170" y2="172" stroke="url(#gold)" stroke-width="2.5" opacity="0.6"/>
+    <line x1="200" y1="155" x2="230" y2="172" stroke="url(#gold)" stroke-width="2.5" opacity="0.6"/>
+
+    <circle cx="163" cy="133" r="9.5" fill="url(#sphereGold)"/>
+    <circle cx="237" cy="133" r="9.5" fill="url(#sphereGold)"/>
+    <circle cx="170" cy="172" r="7" fill="url(#sphereGreen)"/>
+    <circle cx="230" cy="172" r="7" fill="url(#sphereGreen)"/>
+    <circle cx="200" cy="155" r="12" fill="url(#sphereGold)"/>
+  </g>
+
+  <!-- ===== Folhas centrais (elemento de assinatura, na frente de tudo) ===== -->
+  <g transform="translate(200,222) scale(0.88)">
+    <!-- caule -->
+    <path d="M 0 62 C 0 34, 0 12, 0 -6" stroke="url(#leafGold)" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+    <!-- folha dourada (esquerda, atrás da verde) -->
+    <path d="M 0 2
+             C -42 -8, -64 -46, -51 -84
+             C -15 -71, 4 -36, 0 2 Z"
+          fill="url(#leafGold)" stroke="#5c4413" stroke-width="2"/>
+    <path d="M -49 -81 C -30 -63, -9 -36, -1 -4" stroke="#5c4413" stroke-width="1.5" fill="none" opacity="0.7"/>
+    <!-- highlight de luz na folha dourada -->
+    <path d="M -44 -76 C -34 -60, -22 -42, -10 -22" stroke="#fff3c4" stroke-width="2" fill="none" opacity="0.55" stroke-linecap="round"/>
+
+    <!-- folha verde (direita, na frente) -->
+    <path d="M 0 6
+             C 48 -6, 74 -50, 59 -93
+             C 19 -78, -6 -40, 0 6 Z"
+          fill="url(#leafGreenDark)" stroke="#0f3309" stroke-width="2.5"/>
+    <path d="M 55 -89 C 36 -67, 11 -36, 1 0" stroke="#0f3309" stroke-width="1.7" fill="none" opacity="0.75"/>
+    <!-- highlight de luz na folha verde -->
+    <path d="M 50 -84 C 34 -64, 16 -40, 4 -14" stroke="#dfffc2" stroke-width="2.2" fill="none" opacity="0.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- brilho geral sutil -->
+  <circle cx="200" cy="200" r="195" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
+</svg>

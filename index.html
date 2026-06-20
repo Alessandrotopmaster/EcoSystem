@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoSystem — O sistema que te impulsiona</title>
+<meta name="description" content="EcoSystem: a escada do sucesso é EcoSystem — o sistema que te impulsiona.">
+<script>document.documentElement.classList.remove('no-js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="EcoSystem - início">
+      <img src="img/eco-badge.svg" alt="" class="brand-badge" width="36" height="36">
+      <span class="brand-eco">Eco</span><span class="brand-system">System</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#recursos" class="nav-link">Recursos</a>
+      <a href="#niveis" class="nav-link">Níveis</a>
+      <a href="#depoimentos" class="nav-link">Depoimentos</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <a href="#contato" class="nav-link nav-cta">Entrar no sistema</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="city-skyline" aria-hidden="true">
+    <svg viewBox="0 0 1600 420" preserveAspectRatio="none" class="skyline-svg">
+      <defs>
+        <linearGradient id="skyFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1a0f08" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#0a0604" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <!-- back buildings -->
+      <g class="bldg-back" fill="#3a2415">
+        <rect x="0" y="190" width="70" height="230"/>
+        <rect x="80" y="140" width="55" height="280"/>
+        <rect x="150" y="210" width="90" height="210"/>
+        <rect x="260" y="100" width="60" height="320"/>
+        <rect x="335" y="170" width="75" height="250"/>
+        <rect x="430" y="120" width="50" height="300"/>
+        <rect x="500" y="200" width="100" height="220"/>
+        <rect x="620" y="150" width="65" height="270"/>
+        <rect x="700" y="90" width="55" height="330"/>
+        <rect x="770" y="180" width="85" height="240"/>
+        <rect x="870" y="130" width="60" height="290"/>
+        <rect x="945" y="200" width="95" height="220"/>
+        <rect x="1055" y="110" width="55" height="310"/>
+        <rect x="1125" y="170" width="75" height="250"/>
+        <rect x="1215" y="140" width="60" height="280"/>
+        <rect x="1290" y="200" width="90" height="220"/>
+        <rect x="1395" y="120" width="55" height="300"/>
+        <rect x="1465" y="180" width="80" height="240"/>
+        <rect x="1560" y="150" width="40" height="270"/>
+      </g>
+      <!-- front buildings -->
+      <g class="bldg-front" fill="#1c1109">
+        <rect x="20" y="260" width="110" height="160"/>
+        <rect x="150" y="300" width="80" height="120"/>
+        <rect x="245" y="230" width="120" height="190"/>
+        <rect x="385" y="280" width="90" height="140"/>
+        <rect x="495" y="250" width="130" height="170"/>
+        <rect x="645" y="300" width="85" height="120"/>
+        <rect x="745" y="260" width="115" height="160"/>
+        <rect x="875" y="230" width="95" height="190"/>
+        <rect x="985" y="290" width="120" height="130"/>
+        <rect x="1120" y="250" width="90" height="170"/>
+        <rect x="1225" y="280" width="110" height="140"/>
+        <rect x="1350" y="240" width="100" height="180"/>
+        <rect x="1465" y="290" width="135" height="130"/>
+      </g>
+      <!-- windows (lights) -->
+      <g class="bldg-lights">
+        <!-- generated grid of small rects acting as lit windows -->
+      </g>
+    </svg>
+    <div class="window-grid" aria-hidden="true"></div>
+    <div class="sky-gradient"></div>
+  </div>
+
+  <div class="hero-glow glow-orange"></div>
+  <div class="hero-glow glow-red"></div>
+
+  <div class="container hero-content">
+    <p class="eyebrow">PLATAFORMA DE CRESCIMENTO INTELIGENTE</p>
+
+    <img src="img/eco-badge.svg" alt="Emblema EcoSystem" class="hero-badge" width="168" height="168">
+
+    <h1 class="logo-3d" aria-label="EcoSystem">
+      <span class="logo-eco">Eco</span><span class="logo-system">System</span>
+    </h1>
+
+    <p class="slogan">
+      "A escada do sucesso é <strong>EcoSystem</strong> —<br class="br-mobile">
+      <span class="slogan-highlight">o sistema que te impulsiona</span>"
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contato" class="btn btn-primary">Começar agora</a>
+      <a href="#recursos" class="btn btn-ghost">Ver como funciona</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number" data-count="12400">0</span>
+        <span class="stat-label">Usuários ativos</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-count="98">0</span>
+        <span class="stat-suffix">%</span>
+        <span class="stat-label">Satisfação</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-count="24">0</span>
+        <span class="stat-suffix">/7</span>
+        <span class="stat-label">Suporte ativo</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section class="section" id="sobre">
+  <div class="container">
+    <span class="section-eyebrow">O ECOSSISTEMA</span>
+    <h2 class="section-title">Um sistema, <span class="text-gradient">vários degraus</span> até o topo</h2>
+    <p class="section-lead">
+      EcoSystem conecta pessoas, ferramentas e oportunidades em um único ambiente digital.
+      Cada etapa que você sobe foi desenhada para sustentar a próxima — como uma escada real,
+      construída para resistir ao seu próprio peso e ao de quem vem atrás de você.
+    </p>
+
+    <div class="about-grid">
+      <article class="about-card">
+        <div class="about-icon icon-yellow">⚡</div>
+        <h3>Energia constante</h3>
+        <p>Automação inteligente que mantém seu progresso em movimento, mesmo quando você não está olhando.</p>
+      </article>
+      <article class="about-card">
+        <div class="about-icon icon-orange">🔗</div>
+        <h3>Conexões reais</h3>
+        <p>Uma rede de pessoas e oportunidades que crescem junto com você dentro do ecossistema.</p>
+      </article>
+      <article class="about-card">
+        <div class="about-icon icon-red">📈</div>
+        <h3>Crescimento visível</h3>
+        <p>Métricas claras, degrau por degrau, para você nunca perder de vista o quanto já subiu.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECURSOS ===== -->
+<section class="section section-dark" id="recursos">
+  <div class="container">
+    <span class="section-eyebrow">RECURSOS</span>
+    <h2 class="section-title">Tudo que impulsiona o seu próximo passo</h2>
+
+    <div class="features-grid">
+      <article class="feature-card">
+        <div class="feature-glow glow-yellow"></div>
+        <h3>Painel inteligente</h3>
+        <p>Visualize cada etapa da sua jornada com dados em tempo real e alertas automáticos.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-glow glow-orange"></div>
+        <h3>Automação de tarefas</h3>
+        <p>Deixe o sistema cuidar do trabalho repetitivo enquanto você foca no que move a agulha.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-glow glow-red"></div>
+        <h3>Comunidade ativa</h3>
+        <p>Troque experiências com quem já subiu os degraus que você está prestes a subir.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-glow glow-yellow"></div>
+        <h3>Metas e marcos</h3>
+        <p>Defina objetivos claros e acompanhe cada conquista com indicadores visuais simples.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-glow glow-orange"></div>
+        <h3>Suporte dedicado</h3>
+        <p>Equipe disponível para te ajudar a destravar qualquer degrau mais difícil da escada.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-glow glow-red"></div>
+        <h3>Segurança em primeiro lugar</h3>
+        <p>Seus dados e seu progresso protegidos em cada camada do ecossistema.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NÍVEIS / ESCADA ===== -->
+<section class="section" id="niveis">
+  <div class="container">
+    <span class="section-eyebrow">A ESCADA</span>
+    <h2 class="section-title">Cada degrau te deixa <span class="text-gradient">mais perto do topo</span></h2>
+    <p class="section-lead">Um caminho progressivo, pensado para que cada etapa sustente a seguinte.</p>
+
+    <div class="ladder">
+      <div class="ladder-step" data-step="01">
+        <span class="step-index">01</span>
+        <h3>Entrada</h3>
+        <p>Configure seu perfil e descubra o ponto exato em que você está na jornada.</p>
+      </div>
+      <div class="ladder-step" data-step="02">
+        <span class="step-index">02</span>
+        <h3>Ativação</h3>
+        <p>O sistema conecta as primeiras ferramentas e oportunidades ao seu plano.</p>
+      </div>
+      <div class="ladder-step" data-step="03">
+        <span class="step-index">03</span>
+        <h3>Aceleração</h3>
+        <p>Automação e comunidade entram em ação para multiplicar seu ritmo de crescimento.</p>
+      </div>
+      <div class="ladder-step" data-step="04">
+        <span class="step-index">04</span>
+        <h3>Topo</h3>
+        <p>Resultados consolidados — e o próximo ciclo de crescimento já começa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section class="section section-dark" id="depoimentos">
+  <div class="container">
+    <span class="section-eyebrow">DEPOIMENTOS</span>
+    <h2 class="section-title">Quem já subiu, recomenda</h2>
+
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <p class="testimonial-text">"Em poucos meses consegui organizar tudo o que antes estava espalhado. O EcoSystem virou minha base diária."</p>
+        <div class="testimonial-author">
+          <div class="avatar">RM</div>
+          <div>
+            <strong>Rafael M.</strong>
+            <span>Empreendedor digital</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <p class="testimonial-text">"A sensação é literalmente de subir degraus. Cada etapa me mostra exatamente o que fazer a seguir."</p>
+        <div class="testimonial-author">
+          <div class="avatar">CL</div>
+          <div>
+            <strong>Carla L.</strong>
+            <span>Consultora</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <p class="testimonial-text">"O suporte 24/7 fez toda a diferença quando travei em um dos níveis. Resolveram rápido e segui em frente."</p>
+        <div class="testimonial-author">
+          <div class="avatar">JT</div>
+          <div>
+            <strong>João T.</strong>
+            <span>Criador de conteúdo</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" id="faq">
+  <div class="container">
+    <span class="section-eyebrow">DÚVIDAS FREQUENTES</span>
+    <h2 class="section-title">Perguntas e respostas</h2>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>O que é o EcoSystem?</summary>
+        <p>É uma plataforma que organiza ferramentas, comunidade e metas em um único sistema progressivo, pensado para impulsionar seu crescimento passo a passo.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso de conhecimento técnico para usar?</summary>
+        <p>Não. A interface foi desenhada para ser simples desde o primeiro degrau, com orientações claras em cada etapa.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Posso cancelar quando quiser?</summary>
+        <p>Sim, o controle é sempre seu. Você gerencia sua assinatura diretamente no painel, sem burocracia.</p>
+      </details>
+      <details class="faq-item">
+        <summary>O suporte está disponível em quais horários?</summary>
+        <p>Nossa equipe está disponível 24 horas por dia, 7 dias por semana, para te ajudar em qualquer degrau da jornada.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="cta-final" id="contato">
+  <div class="container cta-inner">
+    <h2>Pronto para subir o próximo degrau?</h2>
+    <p>Entre no sistema que já está impulsionando milhares de pessoas todos os dias.</p>
+    <a href="#" class="btn btn-primary btn-large">Entrar no EcoSystem</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#top" class="brand brand-footer">
+      <img src="img/eco-badge.svg" alt="" class="brand-badge" width="40" height="40">
+      <span class="brand-eco">Eco</span><span class="brand-system">System</span>
+    </a>
+    <p class="footer-slogan">A escada do sucesso é EcoSystem — o sistema que te impulsiona.</p>
+
+    <nav class="footer-nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#niveis">Níveis</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <p class="footer-copy">© <span id="year"></span> EcoSystem. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
